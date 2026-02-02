@@ -1,0 +1,7 @@
+{
+  "name": "Expresso Bons Amigos III - Brand Identity",
+  "description": "Uma ferramenta de identidade visual para explorar fontes que combinam com a logo e os valores da Expresso Bons Amigos III, equilibrando velocidade, confiança e tradição.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
